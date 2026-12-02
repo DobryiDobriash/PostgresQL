@@ -27,6 +27,6 @@
 | [`lectures/`](lectures/README.md) | Конспекты и ссылки от преподавателя |
 | [`materials/`](materials/README.md) | Файлы и примеры от преподавателя |
 | [`docs/`](docs/README.md) | Инструкции и карта курса |
-|[`Stage/`]| (Stage/) | Этапы проектирования |
+|[`Stage/`](https://github.com/DobryiDobriash/PostgresQL/tree/main/Stage) | Этапы проектирования |
 
 
