@@ -27,5 +27,6 @@
 | [`lectures/`](lectures/README.md) | Конспекты и ссылки от преподавателя |
 | [`materials/`](materials/README.md) | Файлы и примеры от преподавателя |
 | [`docs/`](docs/README.md) | Инструкции и карта курса |
+|[`Stage/`]||
 
 
